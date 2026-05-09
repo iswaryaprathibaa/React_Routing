@@ -1,0 +1,32 @@
+body{
+    background-color:#f4f6f9;
+    font-family:Arial, sans-serif;
+}
+
+.car-card{
+    width:320px;
+    padding:20px;
+    margin:20px;
+    border-radius:18px;
+    background:white;
+    box-shadow:0 6px 18px rgba(0,0,0,0.12);
+    transition:0.3s;
+    display:inline-block;
+    vertical-align:top;
+}
+
+.car-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 24px rgba(0,0,0,0.18);
+}
+
+.car-card h2{
+    color:#1f2937;
+    margin-bottom:15px;
+}
+
+.car-card h3{
+    color:#4b5563;
+    font-weight:500;
+    margin:10px 0;
+}
